@@ -1,0 +1,153 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #fff;
+  padding: 40px;
+  text-align: center;
+}
+
+/* Buttons */
+.filter-buttons {
+  margin-bottom: 20px;
+}
+
+.filter-buttons .btn {
+  padding: 10px 20px;
+  border: none;
+  outline: none;
+  background: #eee;
+  margin: 5px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.filter-buttons .btn:hover {
+  background: #ddd;
+}
+
+.filter-buttons .btn.active {
+  background: #333;
+  color: #fff;
+}
+
+/* Gallery */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  grid-gap: 15px;
+  justify-items: center;
+}
+
+.gallery .item {
+  display: none; /* hidden by default */
+}
+
+.gallery .item img {
+  width: 100%;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.gallery .item img:hover {
+  transform: scale(1.05);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+/* Top bar */
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+/* Buttons */
+.filter-buttons .btn {
+  padding: 10px 20px;
+  border: none;
+  outline: none;
+  background: #eee;
+  margin: 5px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.filter-buttons .btn:hover {
+  background: #ddd;
+}
+
+.filter-buttons .btn.active {
+  background: #333;
+  color: #fff;
+}
+
+/* Toggle Button */
+.toggle-btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 100px;
+  background: #333;
+  color: #fff;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.toggle-btn:hover {
+  background: #555;
+}
+
+/* Gallery */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  grid-gap: 15px;
+  justify-items: center;
+}
+
+.gallery .item {
+  display: none; /* hidden by default */
+}
+.gallery .item img {
+  width: 100%;
+  height: 100%;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+
+.gallery .item img:hover {
+  transform: scale(1.05);
+}
+
+/* Dark Mode */
+body.dark {
+  background: #121212;
+  color: #f1f1f1;
+}
+
+body.dark .filter-buttons .btn {
+  background: #444;
+  color: #fff;
+}
+
+body.dark .filter-buttons .btn.active {
+  background: #fff;
+  color: #000;
+}
+
+body.dark .toggle-btn {
+  background: #eee;
+  color: #000;
+}
